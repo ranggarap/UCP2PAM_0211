@@ -82,6 +82,13 @@ object FormatData {
         }
     }
 
+    /** true jika tanggal ISO berada setelah hari ini (tanggal lokal). */
+    fun isDateAfterToday(isoDate: String): Boolean {
+        if (!isValidIsoDate(isoDate)) return false
+        val today = SimpleDateFormat("yyyy-MM-dd", Locale.US).format(Date())
+        return isoDate > today
+    }
+
     /** Dipakai DatePicker: "2024-03-12" -> epoch millis (UTC). */
     fun dateToMillis(isoDate: String?): Long? {
         if (isoDate.isNullOrBlank()) return null

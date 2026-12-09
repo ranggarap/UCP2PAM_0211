@@ -26,6 +26,7 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
+import androidx.compose.material3.SelectableDates
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.material3.TopAppBar
@@ -48,6 +49,10 @@ import androidx.compose.ui.text.input.KeyboardType
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.example.ternakkuucp2.R
+import java.text.SimpleDateFormat
+import java.util.Calendar
+import java.util.Date
+import java.util.Locale
 import com.example.ternakkuucp2.modeldata.FormatData
 import com.example.ternakkuucp2.modeldata.StatusHewan
 import com.example.ternakkuucp2.uicontroller.viewmodel.EntryViewModel
@@ -63,6 +68,23 @@ fun HalamanEntry(
     val state by viewModel.uiState.collectAsStateWithLifecycle()
     var showDatePicker by remember { mutableStateOf(false) }
     val jenisOptions = stringArrayResource(R.array.jenis_hewan_options)
+
+    // Tanggal yang bisa dipilih maksimal hari ini, besok dan sesudahnya abu-abu.
+    val todayString = remember {
+        SimpleDateFormat("yyyy-MM-dd", Locale.US).format(Date())
+    }
+    val selectableDates = remember(todayString) {
+        object : SelectableDates {
+            override fun isSelectableDate(utcTimeMillis: Long): Boolean {
+                val maxMillis = FormatData.dateToMillis(todayString) ?: return true
+                return utcTimeMillis <= maxMillis
+            }
+
+            override fun isSelectableYear(year: Int): Boolean {
+                return year <= Calendar.getInstance().get(Calendar.YEAR)
+            }
+        }
+    }
 
     LaunchedEffect(hewanId) {
         viewModel.start(hewanId)
@@ -256,9 +278,13 @@ fun HalamanEntry(
     }
 
     if (showDatePicker) {
+        val initialMillis = FormatData.dateToMillis(state.tanggalLahir)
+            ?.takeIf { !FormatData.isDateAfterToday(state.tanggalLahir) }
+            ?: FormatData.dateToMillis(todayString)
+            ?: System.currentTimeMillis()
         val datePickerState = rememberDatePickerState(
-            initialSelectedDateMillis = FormatData.dateToMillis(state.tanggalLahir)
-                ?: System.currentTimeMillis()
+            initialSelectedDateMillis = initialMillis,
+            selectableDates = selectableDates
         )
 
         DatePickerDialog(

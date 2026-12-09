@@ -98,6 +98,7 @@
     <string name="form_error_type">Jenis hewan wajib diisi.</string>
     <string name="form_error_birth_empty">Tanggal lahir wajib diisi.</string>
     <string name="form_error_birth_format">Format tanggal harus YYYY-MM-DD.</string>
+    <string name="form_error_birth_future">Tanggal lahir maksimal hari ini, tidak bisa besok atau sesudahnya.</string>
     <string name="form_error_price_empty">Harga wajib diisi.</string>
     <string name="form_error_price_invalid">Harga harus berupa angka lebih dari 0.</string>
     <string name="form_error_generic">Gagal menyimpan data ternak.</string>

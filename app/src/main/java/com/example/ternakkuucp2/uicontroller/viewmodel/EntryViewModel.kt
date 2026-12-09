@@ -124,6 +124,9 @@ class EntryViewModel(
             !FormatData.isValidIsoDate(state.tanggalLahir) ->
                 ContainerApp.string(R.string.form_error_birth_format)
 
+            FormatData.isDateAfterToday(state.tanggalLahir) ->
+                ContainerApp.string(R.string.form_error_birth_future)
+
             else -> null
         }
         val hargaValue = state.harga.toLongOrNull()
