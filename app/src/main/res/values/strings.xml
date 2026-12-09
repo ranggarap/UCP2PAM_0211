@@ -1,0 +1,142 @@
+<resources>
+    <string name="app_name">TernakKU</string>
+    <string name="app_tagline">Sistem Manajemen Katalog Ternak</string>
+
+    <!-- Umum -->
+    <string name="label_email">Email</string>
+    <string name="label_password">Password</string>
+    <string name="label_username">Username</string>
+    <string name="label_confirm_password">Konfirmasi Password</string>
+    <string name="placeholder_email">nama@email.com</string>
+    <string name="action_login">Masuk</string>
+    <string name="action_register">Daftar</string>
+    <string name="action_register_now">Daftar sekarang</string>
+    <string name="action_back">Kembali</string>
+    <string name="action_cancel">Batal</string>
+    <string name="action_delete">Hapus</string>
+    <string name="action_edit">Ubah</string>
+    <string name="action_retry">Coba lagi</string>
+    <string name="action_pick">Pilih</string>
+    <string name="action_logout">Keluar</string>
+    <string name="action_show_password">Lihat</string>
+    <string name="action_hide_password">Sembunyikan</string>
+    <string name="action_add_hewan">Tambah Ternak</string>
+    <string name="action_save_changes">Simpan Perubahan</string>
+    <string name="status_available">Tersedia</string>
+    <string name="status_sold">Terjual</string>
+
+    <!-- Login -->
+    <string name="login_title">Masuk ke akun</string>
+    <string name="login_subtitle">Gunakan email dan password yang sudah terdaftar.</string>
+    <string name="login_no_account">Belum punya akun?</string>
+    <string name="login_error_empty">Email dan password wajib diisi.</string>
+    <string name="login_error_email_invalid">Format email tidak valid.</string>
+    <string name="login_error_generic">Login gagal, silakan coba lagi.</string>
+
+    <!-- Registrasi -->
+    <string name="register_title">Buat akun baru</string>
+    <string name="register_subtitle">Akun ini dipakai untuk mengakses seluruh fitur manajemen ternak.</string>
+    <string name="register_username_placeholder">minimal 3 karakter, tanpa spasi</string>
+    <string name="register_password_helper">Minimal 8 karakter</string>
+    <string name="register_have_account">Sudah punya akun?</string>
+    <string name="register_error_username_empty">Username wajib diisi.</string>
+    <string name="register_error_username_short">Username minimal 3 karakter.</string>
+    <string name="register_error_username_space">Username tidak boleh mengandung spasi.</string>
+    <string name="register_error_email_empty">Email wajib diisi.</string>
+    <string name="register_error_email_invalid">Format email tidak valid.</string>
+    <string name="register_error_password_short">Password minimal 8 karakter.</string>
+    <string name="register_error_password_mismatch">Konfirmasi password tidak sama.</string>
+    <string name="register_error_generic">Registrasi gagal, silakan coba lagi.</string>
+
+    <!-- Beranda -->
+    <string name="home_greeting">Halo, %1$s</string>
+    <string name="home_default_user">Peternak</string>
+    <string name="home_hewan_count">%1$d ternak terdaftar</string>
+    <string name="home_search_label">Cari ternak</string>
+    <string name="home_search_placeholder">Nama atau jenis hewan</string>
+    <string name="home_hewan_meta">%1$s • %2$s</string>
+    <string name="home_filter_all">Semua</string>
+    <string name="home_empty_title">Belum ada data ternak</string>
+    <string name="home_empty_subtitle">Tambahkan data ternak pertama kamu dengan tombol di bawah.</string>
+    <string name="home_not_found_title">Ternak tidak ditemukan</string>
+    <string name="home_not_found_subtitle">Coba kata kunci lain atau ubah filter status.</string>
+    <string name="home_load_error_title">Gagal memuat data</string>
+    <string name="home_load_error">Gagal memuat katalog ternak.</string>
+
+    <!-- Detail -->
+    <string name="detail_appbar">Detail Ternak</string>
+    <string name="detail_id">ID Ternak</string>
+    <string name="detail_birth_date">Tanggal lahir</string>
+    <string name="detail_age">Umur</string>
+    <string name="detail_created">Dibuat</string>
+    <string name="detail_updated">Diperbarui</string>
+    <string name="detail_edit_button">Ubah Data</string>
+    <string name="detail_delete_button">Hapus Ternak</string>
+    <string name="detail_error_title">Data tidak dapat dimuat</string>
+    <string name="detail_delete_title">Hapus data ternak?</string>
+    <string name="detail_delete_message">Data “%1$s” akan dihapus permanen dari katalog.</string>
+    <string name="detail_id_value">#%1$d</string>
+    <string name="detail_error_not_found">Data ternak tidak ditemukan.</string>
+    <string name="detail_delete_error">Gagal menghapus data ternak.</string>
+
+    <!-- Form tambah / ubah ternak -->
+    <string name="form_title_add">Tambah Ternak</string>
+    <string name="form_title_edit">Ubah Data Ternak</string>
+    <string name="form_name_label">Nama ternak</string>
+    <string name="form_name_placeholder">Contoh: Sapi Limousin A1</string>
+    <string name="form_type_label">Jenis hewan</string>
+    <string name="form_type_label_manual">Jenis (bisa diisi manual)</string>
+    <string name="form_type_placeholder">Sapi, Kambing, Domba, …</string>
+    <string name="form_birth_label">Tanggal lahir</string>
+    <string name="form_birth_placeholder">YYYY-MM-DD</string>
+    <string name="form_price_label">Harga (Rp)</string>
+    <string name="form_price_placeholder">Contoh: 24500000</string>
+    <string name="form_price_preview">Pratinjau: %1$s</string>
+    <string name="form_price_helper">Masukkan angka tanpa titik atau koma</string>
+    <string name="form_status_label">Status penjualan</string>
+    <string name="form_error_name">Nama hewan wajib diisi.</string>
+    <string name="form_error_type">Jenis hewan wajib diisi.</string>
+    <string name="form_error_birth_empty">Tanggal lahir wajib diisi.</string>
+    <string name="form_error_birth_format">Format tanggal harus YYYY-MM-DD.</string>
+    <string name="form_error_price_empty">Harga wajib diisi.</string>
+    <string name="form_error_price_invalid">Harga harus berupa angka lebih dari 0.</string>
+    <string name="form_error_generic">Gagal menyimpan data ternak.</string>
+
+    <string name="repo_error_load">Gagal memuat katalog ternak.</string>
+    <string name="repo_error_detail">Data ternak tidak ditemukan.</string>
+    <string name="repo_error_create">Gagal menambahkan data ternak.</string>
+    <string name="repo_error_update">Gagal memperbarui data ternak.</string>
+    <string name="repo_error_delete">Gagal menghapus data ternak.</string>
+    <string name="repo_login_failed">Login gagal, token tidak diterima.</string>
+    <string name="repo_register_success">Registrasi berhasil.</string>
+    <string name="repo_delete_success">Data ternak berhasil dihapus.</string>
+
+    <!-- Umur hewan -->
+    <string name="age_years">%1$d th</string>
+    <string name="age_months">%1$d bl</string>
+    <string name="age_years_months">%1$d th %2$d bl</string>
+    <string name="age_less_than_month">&lt; 1 bl</string>
+    <string name="age_not_born">Belum lahir</string>
+    <string name="age_unknown">-</string>
+
+    <!-- Pesan kesalahan koneksi -->
+    <string name="error_timeout">Koneksi ke server timeout. Coba lagi.</string>
+    <string name="error_connect">Gagal terhubung ke server. Pastikan backend sudah berjalan.</string>
+    <string name="error_host">Alamat server tidak ditemukan. Periksa pengaturan alamat server.</string>
+    <string name="error_io">Tidak ada koneksi internet atau server tidak dapat dijangkau.</string>
+    <string name="error_unknown">Terjadi kesalahan yang tidak diketahui.</string>
+    <string name="error_unauthorized">Sesi berakhir atau kredensial salah. Silakan login kembali.</string>
+    <string name="error_forbidden">Token tidak valid atau sudah kedaluwarsa. Silakan login kembali.</string>
+    <string name="error_not_found">Data tidak ditemukan.</string>
+    <string name="error_server">Server sedang bermasalah. Coba beberapa saat lagi.</string>
+    <string name="error_request_code">Permintaan gagal (kode %1$d).</string>
+
+    <string-array name="jenis_hewan_options">
+        <item>Sapi</item>
+        <item>Kambing</item>
+        <item>Domba</item>
+        <item>Unggas</item>
+        <item>Bebek</item>
+        <item>Kuda</item>
+    </string-array>
+</resources>
