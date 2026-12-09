@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Jarak / spacing -->
+    <dimen name="space_2">2dp</dimen>
+    <dimen name="space_4">4dp</dimen>
+    <dimen name="space_6">6dp</dimen>
+    <dimen name="space_8">8dp</dimen>
+    <dimen name="space_10">10dp</dimen>
+    <dimen name="space_12">12dp</dimen>
+    <dimen name="space_14">14dp</dimen>
+    <dimen name="space_16">16dp</dimen>
+    <dimen name="space_18">18dp</dimen>
+    <dimen name="space_20">20dp</dimen>
+    <dimen name="space_24">24dp</dimen>
+    <dimen name="space_28">28dp</dimen>
+    <dimen name="space_32">32dp</dimen>
+    <dimen name="space_48">48dp</dimen>
+    <dimen name="space_64">64dp</dimen>
+    <dimen name="space_96">96dp</dimen>
+
+    <!-- Padding layar -->
+    <dimen name="screen_padding_horizontal">20dp</dimen>
+    <dimen name="screen_padding_horizontal_large">24dp</dimen>
+    <dimen name="screen_padding_vertical">8dp</dimen>
+    <dimen name="screen_padding_vertical_large">24dp</dimen>
+    <dimen name="content_bottom_padding">96dp</dimen>
+
+    <!-- Sudut / corner -->
+    <dimen name="corner_field">14dp</dimen>
+    <dimen name="corner_card">18dp</dimen>
+    <dimen name="corner_card_large">22dp</dimen>
+    <dimen name="corner_dialog">28dp</dimen>
+    <dimen name="corner_pill">50dp</dimen>
+
+    <!-- Ukuran komponen -->
+    <dimen name="button_height">52dp</dimen>
+    <dimen name="avatar_size">52dp</dimen>
+    <dimen name="avatar_size_large">64dp</dimen>
+    <dimen name="logo_size">92dp</dimen>
+    <dimen name="logo_size_splash">96dp</dimen>
+    <dimen name="icon_button_size">36dp</dimen>
+    <dimen name="icon_size_small">18dp</dimen>
+    <dimen name="icon_size_medium">26dp</dimen>
+    <dimen name="progress_size">22dp</dimen>
+    <dimen name="progress_size_small">26dp</dimen>
+    <dimen name="status_dot_size">6dp</dimen>
+    <dimen name="card_elevation">1dp</dimen>
+    <dimen name="dialog_elevation">12dp</dimen>
+    <dimen name="info_label_width">130dp</dimen>
+    <dimen name="empty_state_horizontal_padding">24dp</dimen>
+    <dimen name="empty_state_vertical_padding">48dp</dimen>
+
+    <!-- Ukuran teks emoji -->
+    <dimen name="text_emoji_small">26sp</dimen>
+    <dimen name="text_emoji_medium">32sp</dimen>
+    <dimen name="text_emoji_large">46sp</dimen>
+    <dimen name="text_emoji_xlarge">48sp</dimen>
+    <dimen name="text_emoji_huge">56sp</dimen>
+</resources>
